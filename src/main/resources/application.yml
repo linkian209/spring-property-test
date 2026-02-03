@@ -1,0 +1,15 @@
+app:
+  greeting: Hello from application.yml!
+  camelCase: Hello from application.yml in camelCase
+  kebab-case: Hello from application.yml in kebab-case
+
+rootCamelCase: Hello from application.yml with a rootCamelCase
+root-kebab-case: Hello from application.yml with a root-kebab-case
+
+camelCase:
+  camelCase: Hello from application.yml in camelCase.camelCase
+  kebab-case: Hello from application.yml in camelCase.kebab-case
+
+kebab-case:
+  camelCase: Hello from application.yml in kebab-case.camelCase
+  kebab-case: Hello from application.yml in kebab-case.kebab-case
