@@ -23,6 +23,15 @@ This project demonstrates how Spring Boot binds configuration properties from `a
 
 The application prints any configuration properties that differ from the defaults defined in `application.yml`.
 
+## Properties
+You can see the full list of properties in the `application.yml` file in `src/main/resources` but below is a short list of ones that you may want to consider:
+- app.camelCase
+- app.kebab-case
+- camelCase.camelCase
+- camelCase.kabeb-case
+- kebab-case.camelCase
+- kebab-case.kabeb-case
+
 ## Findings
 What I have discovered is that the Spring [documentation](https://docs.spring.io/spring-boot/reference/features/external-config.html#features.external-config.typesafe-configuration-properties.validation) is basically correct, except for one piece. Variables that are defined using only camelCase can be defined as environemnt variables. Spring's documentation states in its [notes](https://github.com/spring-projects/spring-boot/blob/fae35455769a9f6af8911fa9d3e984bff5070542/documentation/spring-boot-docs/src/docs/antora/modules/reference/pages/features/external-config.adoc#L1347) about `@Value` and relaxed binding that a variable named `demo.itemPrice` when used with `@Value` would not consider an environment variable named `DEMO_ITEMPRICE`. But that isn't the case. See a sample run below:
 ```bash
